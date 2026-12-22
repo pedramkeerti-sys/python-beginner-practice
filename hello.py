@@ -1,4 +1,3 @@
-
 name = "Keerti"
 
 print("Hello World")
